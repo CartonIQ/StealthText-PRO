@@ -1,15 +1,13 @@
 <div align="center">
-  <img src="store/play_icon_512.png" width="144" alt="StealthText PRO icon">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E66A4E,100:29324A&height=230&section=header&text=StealthText%20PRO&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Your%20secrets.%20Your%20control.&descSize=18&descAlignY=58" width="100%" alt="Animated StealthText PRO banner">
 
-  <h1>StealthText PRO</h1>
-  <p><strong>Hide secrets inside ordinary photos.</strong></p>
-  <p>Encrypted steganography and secret-sharing tools for Android.</p>
+  <img src="store/play_icon_512.png" width="128" alt="StealthText PRO app icon">
 
+  <p><strong>Encrypted steganography and secret-sharing tools for Android.</strong></p>
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&pause=1200&color=E66A4E&center=true&vCenter=true&width=520&lines=Your+secrets.+Your+control.;Encrypt.+Embed.+Reveal.;Designed+for+private%2C+offline-first+use." alt="Your secrets. Your control. Encrypt. Embed. Reveal.">
   <br><br>
   <a href="https://github.com/CartonIQ/StealthText-PRO/releases/latest"><img src="https://img.shields.io/badge/Download-Latest%20APK-E66A4E?style=for-the-badge&logo=android&logoColor=white" alt="Download latest APK"></a>
   <a href="https://github.com/CartonIQ/StealthText-PRO/issues"><img src="https://img.shields.io/badge/Support-Report%20an%20issue-29324A?style=for-the-badge&logo=github&logoColor=white" alt="Report an issue"></a>
-
   <br><br>
   <img src="https://img.shields.io/badge/Android-10%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 10 or later">
   <img src="https://img.shields.io/badge/Kotlin-1.9.24-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin 1.9.24">
@@ -154,6 +152,7 @@ StealthText PRO is proprietary software. Copyright © 2026 CartoniQ. All rights 
 ---
 
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:29324A,100:E66A4E&height=130&section=footer&animation=fadeIn" width="100%" alt="Animated vermilion and indigo footer banner">
   <strong>Your secrets. Your control.</strong><br>
   Made with care by CartoniQ.
 </div>
