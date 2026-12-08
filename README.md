@@ -1,243 +1,159 @@
 <div align="center">
-  <img src="store/play_icon_512.png" width="150" alt="StealthText PRO icon">
+  <img src="store/play_icon_512.png" width="144" alt="StealthText PRO icon">
 
-  # StealthText PRO
+  <h1>StealthText PRO</h1>
+  <p><strong>Hide secrets inside ordinary photos.</strong></p>
+  <p>Encrypted steganography and secret-sharing tools for Android.</p>
 
-  ### Hide secrets inside ordinary photos.
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&pause=1200&color=E66A4E&center=true&vCenter=true&width=520&lines=Your+secrets.+Your+control.;Encrypt.+Embed.+Reveal.;Designed+for+private%2C+offline-first+use." alt="Your secrets. Your control. Encrypt. Embed. Reveal.">
+  <br><br>
+  <a href="https://github.com/CartonIQ/StealthText-PRO/releases/latest"><img src="https://img.shields.io/badge/Download-Latest%20APK-E66A4E?style=for-the-badge&logo=android&logoColor=white" alt="Download latest APK"></a>
+  <a href="https://github.com/CartonIQ/StealthText-PRO/issues"><img src="https://img.shields.io/badge/Support-Report%20an%20issue-29324A?style=for-the-badge&logo=github&logoColor=white" alt="Report an issue"></a>
 
-  *Offline-first steganography and encrypted secret sharing for Android*
-
-  [![Android](https://img.shields.io/badge/Android-10%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com)
-  [![Kotlin](https://img.shields.io/badge/Kotlin-1.9.24-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org)
-  [![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/compose)
-  [![License](https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge)](#license)
-
-  [Download APK](https://github.com/CartonIQ/StealthText-PRO/releases/latest) · [Report a Bug](https://github.com/CartonIQ/StealthText-PRO/issues) · [Website](https://cartoniq.runs-at.dev)
+  <br><br>
+  <img src="https://img.shields.io/badge/Android-10%2B-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 10 or later">
+  <img src="https://img.shields.io/badge/Kotlin-1.9.24-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin 1.9.24">
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?style=flat-square&logo=android&logoColor=white" alt="Jetpack Compose and Material 3">
+  <img src="https://img.shields.io/badge/License-Proprietary-B84545?style=flat-square" alt="Proprietary license">
 </div>
 
 ---
+
+## Contents
+
+[About](#about) · [Highlights](#at-a-glance) · [Features](#features) · [How it works](#how-it-works) · [Download](#download) · [Privacy](#privacy--advertising) · [Limitations](#important-limitations) · [Support](#support)
 
 ## About
 
-**StealthText PRO** is an Android privacy and steganography application created by **CartoniQ**. It can hide encrypted text, PDF or text files, and voice notes inside PNG photos while keeping the core workflow on your device.
+**StealthText PRO** is a privacy-focused Android app by **CartoniQ**. It encrypts text, supported files, and voice notes, then embeds the payload into PNG photos. The app also includes a private vault, secret-sharing tools, and flexible ways to protect access to your data.
 
-The app combines **LSB pixel encoding**, **AES-256-GCM**, password-based key derivation, and several additional privacy tools in a polished Samurai Glass interface.
+The visual style takes inspiration from a night sky, warm vermilion accents, and Samurai Glass. The core hide-and-reveal features are designed to work locally on your device, without an app account or app server.
 
 > [!IMPORTANT]
-> StealthText is a privacy tool, not a guarantee of anonymity or forensic invisibility. Do not use it as the only protection for life-critical secrets. Always preserve an unmodified copy of the original image.
+> StealthText is a privacy tool—not a guarantee of anonymity or forensic invisibility. Do not rely on it as your only protection for life-critical secrets. Keep a safe copy of important originals.
 
----
+## At a glance
 
-## Why StealthText
-
-- **Hide data naturally** — embed secrets inside ordinary-looking photos
-- **Keep control local** — hiding, revealing, vault, and audio tools work offline
-- **Protect access** — PIN, biometric vault, decoy password, and duress PIN
-- **Share safely** — send PNG files without automatic image recompression
-- **Use flexibly** — hide text, documents, voice notes, or split secrets
-- **Stay accessible** — 15-language interface with RTL support
-
----
+<table>
+  <tr>
+    <td align="center" width="25%"><strong>🔐 Encrypted</strong><br>AES-256-GCM payload protection</td>
+    <td align="center" width="25%"><strong>🖼️ Image-based</strong><br>Secrets embedded in PNG photos</td>
+    <td align="center" width="25%"><strong>📴 Local-first</strong><br>Core workflows run on-device</td>
+    <td align="center" width="25%"><strong>🌍 Multilingual</strong><br>15 interface languages</td>
+  </tr>
+</table>
 
 ## Features
 
-### Hiding and revealing
+<details open>
+  <summary><strong>🖼️ Hide and reveal</strong></summary>
+  <br>
 
-| Feature | Description |
-|---|---|
-| **Text hiding** | Encrypt and embed text inside lossless PNG images |
-| **File hiding** | Hide supported PDF and TXT files |
-| **Voice notes** | Record a voice note and embed it directly in a cover image |
-| **Invisible text** | Hide a short message inside visible text using invisible Unicode characters |
-| **Smart hiding** | Select textured image regions for data placement |
-| **Cover Scout** | Rank cover photos based on texture and estimated capacity |
-| **Cover generator** | Create a film-grain PNG sized for the selected payload |
-| **Storm Mode** | Experimental brightness-based hiding intended to survive JPEG compression |
+  - Hide and reveal encrypted text, supported PDF/TXT files, and voice notes
+  - Choose a bit depth and check estimated image capacity
+  - **Smart Hiding** selects textured regions for embedding
+  - **Cover Scout** compares photos by texture and estimated capacity
+  - Generate a film-grain cover image when you need one
+  - **Invisible Text** embeds a short message in visible text using invisible Unicode characters
+  - Share the original PNG as a file or save it to Downloads
+</details>
 
-### Security and privacy
+<details>
+  <summary><strong>🛡️ Access protection and privacy tools</strong></summary>
+  <br>
 
-| Feature | Description |
-|---|---|
-| **AES-256-GCM** | Payload encryption with authenticated encryption |
-| **PBKDF2-HMAC-SHA256** | 256-bit key derivation with 200,000 rounds |
-| **Randomized encoding** | Payload bytes are scattered using password-derived placement |
-| **Four Gates** | Store up to four separate secrets behind four passwords |
-| **Decoy password** | Display a harmless payload under a secondary password |
-| **Private vault** | PIN or biometric access for local stored secrets |
-| **Hanko signatures** | P-256 Android Keystore signatures for supported payloads |
-| **Key files** | Optionally require an exact key file in addition to a password |
-| **Burn after reading** | Remove the vault copy after an in-app reveal |
-| **Duress PIN** | Wipes configured vault and temporary app data |
-| **Dead-man switch** | Optional inactivity timer for clearing configured app data |
-| **Screenshot protection** | Optional `FLAG_SECURE` protection |
+  - App PIN, biometric vault, shake-to-lock, and optional screenshot protection
+  - **Decoy password** and **duress PIN** options
+  - Optional inactivity-based data wipe and burn-after-reading behavior
+  - Clipboard auto-clear setting
+  - Optional key-file plus password workflow
+  - Clean Photo tool for removing common image metadata
+</details>
 
-### Secret sharing and tools
+<details>
+  <summary><strong>🧩 Secret sharing and advanced modes</strong></summary>
+  <br>
 
-- **XOR split** — rebuild a secret using two matching image shares
-- **Shamir Secret Sharing** — configure the share count and threshold
-- **Clean Photo** — strip common metadata and create a cleaner JPEG or PNG copy
-- **Quick Capture** — use the camera app to capture a cover photo
-- **Password Forge** — generate pronounceable passwords with a rough strength estimate
-- **Detectability estimate** — low, medium, or high visual-risk guidance after hiding
-- **Direct sharing** — share files unchanged, share PNG images, or save to Downloads
-- **Clipboard protection** — automatically clear copied secret text after the configured interval
+  - **Four Gates**: use separate passwords for multiple payload slots in one photo
+  - **XOR split**: divide a secret between two image shares
+  - **Shamir Secret Sharing**: configure a threshold across multiple shares
+  - **Hanko signatures**: sign supported payloads with an Android Keystore key
+  - **Storm Mode**: experimental short-text mode based on image-block brightness
+  - **Password Forge**, Quick Capture, and a post-encode detectability estimate
+</details>
 
----
+<details>
+  <summary><strong>🌐 Languages</strong></summary>
+  <br>
 
-## How It Works
+  English · Hindi · Urdu · Arabic · Bengali · Spanish · French · Indonesian · Turkish · Portuguese · Russian · Persian · Tamil · Telugu · Marathi
+</details>
 
-1. **Prepare a payload** — StealthText packs the text or file and applies compression.
-2. **Encrypt** — A random salt and nonce are used with PBKDF2-derived AES-256-GCM.
-3. **Select a cover** — The app chooses or accepts a lossless PNG photo.
-4. **Scatter and encode** — Password-derived placement is used across selected pixel bits.
-5. **Reveal** — The password unlocks and authenticates the payload.
-
-> JPEG compression, image editing, screenshots, resizing, and some social apps can damage hidden pixels. Send the resulting PNG as an unmodified file or document whenever it is important to preserve the payload.
-
----
-
-## Languages
-
-English · हिन्दी · اردو · العربية · বাংলা · Español · Français · Bahasa Indonesia · Türkçe · Português · Русский · فارسی · தமிழ் · తెలుగు · मराठी
-
----
-
-## Screenshots
-
-> Screenshot images can be added here once you capture a set from the app.
+## How it works
 
 <div align="center">
 
-| Home | Hide | Reveal | Vault |
+| ① Prepare | ② Encrypt | ③ Embed | ④ Reveal |
 |:---:|:---:|:---:|:---:|
-| *Coming soon* | *Coming soon* | *Coming soon* | *Coming soon* |
+| Choose text, a file, or a voice note | Protect the payload with a password-derived key | Encode it into a PNG cover image | Open the image in StealthText and enter the password |
 
 </div>
 
----
+The app uses AES-256-GCM for payload encryption and PBKDF2-HMAC-SHA256 for password-based key derivation. The encoded data is placed across selected image pixel bits using a password-derived pattern.
 
-## Requirements
+> **Keep the image intact:** JPEG compression, resizing, filters, edits, or social apps that recompress photos can damage hidden data. When sharing, choose **send as file/document** and preserve the original PNG.
 
-- Android 10 or newer
-- Minimum SDK: API 29
-- Target SDK: API 35
-- Current app version: **2.2.0**
-- Voice notes require microphone access
-- Biometric features require an enrolled and supported biometric method
-- Internet access is used for advertising and consent services
+## Screenshots
 
-The core hide/reveal workflow does not require an account or app server.
-
----
+Screenshots are not included yet. Add genuine app screenshots here when ready—for example, a Home, Hide, Reveal, and Vault screen. Avoid publishing screenshots containing real secrets or personal data.
 
 ## Download
 
-The newest signed APK is available on the [Releases page](https://github.com/CartonIQ/StealthText-PRO/releases/latest).
+Get the latest signed APK from the **[GitHub Releases page](https://github.com/CartonIQ/StealthText-PRO/releases/latest)**.
 
-Android may show a **Play Protect / unknown app** warning for APKs installed outside Google Play. Verify the downloaded release and install only from a trusted source.
+- **Android requirement:** Android 10 or newer (API 29+)
+- **Current project version:** 2.2.0
+- Install APKs only from a source you trust. Android may display an install warning for apps downloaded outside Google Play.
 
----
+## Privacy & advertising
 
-## Advertising and Privacy
+StealthText has no app account or app server for secret content. Its core hide-and-reveal workflows are intended to run locally and remain usable without internet access.
 
-StealthText contains Google AdMob and Google User Messaging Platform components. The core hiding and revealing features continue to work when ads or internet access are unavailable, but the app declares network permissions for consent and advertising services.
+The app also includes **Google AdMob** and **Google User Messaging Platform** components. It requests network access for advertising and consent services. Google’s services may process data as described in their documentation and the app’s privacy disclosures; therefore, the app should not be described as entirely offline or as having no third-party data processing.
 
-Before publishing or distributing the app, configure:
+Microphone access is used for voice-note recording. Biometric access is used for the private vault. Review the current privacy policy and store disclosures before installing or publishing.
 
-- Your real AdMob App ID
-- Real banner and interstitial unit IDs
-- Google Play Data Safety declarations
-- Consent and regional privacy behavior
-- Your published privacy policy
-- Applicable app-store disclosures
+## Important limitations
 
-Secret content created inside the app is not sent to an app server.
+- Use PNG to preserve the encoded pixel data; JPEG is lossy.
+- Image resizing, editing, recompression, and some messaging services may destroy a payload.
+- Capacity depends on the cover image and selected settings.
+- Smart Hiding and detectability results are estimates, not security guarantees.
+- Invisible Unicode characters may be stripped by other apps.
+- Storm Mode is experimental; test it with your intended image-sharing workflow.
+- A lost key file cannot be recreated from the password alone.
+- Inactivity timers depend on device time and should not be treated as tamper-proof.
+- Never share actual secret material when asking for support.
 
----
+## Support
 
-## Known Limitations
+Found a bug or have a suggestion? [Open an issue](https://github.com/CartonIQ/StealthText-PRO/issues) with the app version, Android version, device model, and steps to reproduce. Do not attach private photos, passwords, or real secret payloads.
 
-- PNG is recommended for LSB payload preservation
-- WhatsApp, Messenger, and similar services may recompress images
-- Enlarging, cropping, filtering, or editing an encoded image may destroy hidden data
-- Payload capacity depends on image dimensions and selected bit depth
-- Photos above the app's memory safety threshold are rejected
-- Smart hiding estimates and detectability scores are not forensic guarantees
-- Invisible Unicode text can be altered or removed by some apps
-- Storm Mode is an experimental format and should be tested on the target sharing workflow
-- Lost key files cannot be replaced with a new copy
-- Clock changes can affect inactivity-based protections
-- The app is intended for lawful privacy use
+For a sensitive security concern, contact **[cartoniq.business@gmail.com](mailto:cartoniq.business@gmail.com)** privately.
 
----
+## About the developer
 
-## Technology
+Created by **Mohd Arsh**, founder of **CartoniQ**. StealthText was designed and built using an Android phone and Termux.
 
-- **Kotlin** 1.9.24
-- **Jetpack Compose** with Material 3
-- **Android Gradle Plugin** 8.5.2
-- **Gradle** 8.9
-- **Coroutines** 1.8.1
-- **Google AdMob** 23.6.0
-- **Google UMP** 2.2.0
-- **Android Keystore** and `BiometricPrompt`
-- **Java 17** source compatibility
-
----
-
-## Contributing
-
-Bug reports, testing feedback, and feature suggestions are welcome.
-
-Before opening an issue, include:
-
-- App version
-- Android version
-- Device model
-- Steps to reproduce
-- Screenshots or logs where safe to share
-- Whether the cover PNG was edited or recompressed
-
-Please do not upload real secrets or private files while reporting bugs.
-
-[Open an issue](https://github.com/CartonIQ/StealthText-PRO/issues)
-
----
-
-## Security Disclosure
-
-If you discover a security issue, please report it privately by email instead of publishing an exploit or secret payload.
-
-**Email:** [cartoniq.business@gmail.com](mailto:cartoniq.business@gmail.com)
-
-Please allow reasonable time for investigation and a fix before public disclosure.
-
----
-
-## Developer
-
-Built by **Mohd Arsh**, founder of **CartoniQ**.
-
-StealthText was designed, developed, compiled, and signed from an Android phone using Termux, Kotlin, Jetpack Compose, and Gradle.
-
-- Website: [cartoniq.runs-at.dev](https://cartoniq.runs-at.dev)
-- Email: [cartoniq.business@gmail.com](mailto:cartoniq.business@gmail.com)
-- GitHub: [@CartonIQ](https://github.com/CartonIQ)
-
----
+[CartoniQ website](https://cartoniq.runs-at.dev) · [GitHub](https://github.com/CartonIQ) · [Email](mailto:cartoniq.business@gmail.com)
 
 ## License
 
-StealthText PRO is proprietary software. Copyright © 2026 CartoniQ. All rights reserved.
-
-Third-party libraries and Android components remain subject to their respective licenses.
+StealthText PRO is proprietary software. Copyright © 2026 CartoniQ. All rights reserved. Third-party components remain subject to their own licenses.
 
 ---
 
 <div align="center">
-
-**Your secrets stay yours.**
-
-Built with Kotlin and a stubborn belief that useful software can come from anywhere.
-
+  <strong>Your secrets. Your control.</strong><br>
+  Made with care by CartoniQ.
 </div>
