@@ -138,66 +138,6 @@ Android may show a **Play Protect / unknown app** warning for APKs installed out
 
 ---
 
-## Build From Source
-
-### Prerequisites
-
-- Android Studio or a compatible JDK 17 setup
-- Android SDK 35
-- Gradle 8.9
-- An Android device or emulator running API 29+
-
-### Debug build
-
-```bash
-git clone https://github.com/CartonIQ/StealthText-PRO.git
-cd StealthText-PRO
-./gradlew assembleDebug
-```
-
-The resulting APK is located at:
-
-```text
-app/build/outputs/apk/debug/app-debug.apk
-```
-
-On a phone with Termux:
-
-```bash
-~/gradle-8.9/bin/gradle assembleDebug
-```
-
-### Signed release APK
-
-```bash
-keytool -genkeypair \
-  -v \
-  -keystore stealthtext.jks \
-  -alias stealth \
-  -keyalg RSA \
-  -keysize 2048 \
-  -validity 10000
-
-export KS_FILE=$HOME/stealthtext.jks
-export KS_PASS='your-keystore-password'
-export KS_ALIAS=stealth
-
-./gradlew assembleRelease
-```
-
-### Play Store bundle
-
-```bash
-./gradlew bundleRelease
-```
-
-The AAB is written beneath `app/build/outputs/bundle/release/`.
-
-> [!CAUTION]
-> Never commit your keystore or passwords to GitHub or include them in source code. Back up your signing key securely. Losing it may prevent future Play Store updates.
-
----
-
 ## Advertising and Privacy
 
 StealthText contains Google AdMob and Google User Messaging Platform components. The core hiding and revealing features continue to work when ads or internet access are unavailable, but the app declares network permissions for consent and advertising services.
@@ -212,33 +152,6 @@ Before publishing or distributing the app, configure:
 - Applicable app-store disclosures
 
 Secret content created inside the app is not sent to an app server.
-
----
-
-## Project Structure
-
-```text
-app/
-  build.gradle.kts          Android app and dependencies
-  src/main/
-    AndroidManifest.xml     Permissions and app components
-    java/com/cartoniq/
-      stealthtext/
-        MainActivity.kt     App entry point and navigation
-        HideScreens.kt      Hide workflows
-        RevealScreens.kt    Reveal workflows
-        Stego.kt            Pixel and payload steganography
-        Security.kt         Encryption helpers
-        Storm.kt            JPEG-resistant experiment
-        Hanko.kt            Keystore signatures
-        Lang.kt / Lang2.kt  Translations
-        Prefs.kt            Local preferences
-        Share.kt            File sharing and downloads
-        Ads.kt              Advertising and consent
-    res/                    Icons and Android resources
-store/
-  play_icon_512.png         Play Store icon
-```
 
 ---
 
